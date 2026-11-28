@@ -10,7 +10,7 @@ inputs:
     default: https://github.com/yinpengfei/komari-web
   ref:
     description: Optional komari-web ref to build. Uses the repository default branch when empty.
-    default: "525933e3cacfa0fd35d614d478c0d52622c58bcc"
+    default: "f0a62b4e33541bd90ed811d30ce84cbab0b3923b"
   artifact-name:
     description: Optional artifact name for the packed frontend theme.
     default: ""

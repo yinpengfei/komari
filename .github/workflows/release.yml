@@ -23,7 +23,7 @@ jobs:
         env:
           TAG: ${{ github.event.release.tag_name }}
         run: |
-          frontend_ref="525933e3cacfa0fd35d614d478c0d52622c58bcc"
+          frontend_ref="f0a62b4e33541bd90ed811d30ce84cbab0b3923b"
           echo "frontend_ref=$frontend_ref" >> "$GITHUB_OUTPUT"
 
   build-frontend:

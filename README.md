@@ -1,5 +1,7 @@
 # Komari maintenance fork
 
+> This development branch merges upstream 1.6.2; it is not yet released or deployed. See [upgrade notes](UPGRADE_FROM_1_5.md) before migration. The 1.5.2 release information below remains historical.
+
 Current stable release: **1.5.2**, published and built on 2026-10-21. Based on upstream Komari 1.5.1 with privacy and maintenance-link changes. Original MIT license and copyright notices are retained.
 
 - **[Installation, upgrades, backup/restore, and release maintenance (Chinese)](INSTALL_MAINTENANCE.md)**
